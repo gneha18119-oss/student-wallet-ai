@@ -1,3 +1,6 @@
+**Path:** `pubspec.yaml`
+
+```yaml
 name: student_wallet_ai
 description: Student Wallet AI - student income and expense manager
 publish_to: 'none'
